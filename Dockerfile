@@ -9,7 +9,7 @@
 #
 #   docker run --rm -it -v "$PWD:/captures" pcap-tui capture.pcap
 
-FROM rust:1.99-slim-trixie AS build
+FROM rust:1.100-slim-trixie AS build
 WORKDIR /src
 
 COPY Cargo.toml Cargo.lock rustfmt.toml ./
